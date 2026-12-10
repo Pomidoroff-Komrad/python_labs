@@ -8,3 +8,4 @@
 - [ЛР6 — CLI‑утилиты с argparse](src/lab06/README.md)
 - [ЛР7 — Поиск, сортировка и измерение времени](src/lab07/README.md)
 - [ЛР8 — Модель данных без классов: запись Student как словарь, валидация и сериализация](src/lab08/README.md)
+- [ЛР9 — «База данных» на CSV: CRUD-функции над students.csv и CLI](src/lab09/README.md)
